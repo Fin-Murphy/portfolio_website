@@ -15,6 +15,11 @@ const PROJECTS = [
     href: "https://github.com/Fin-Murphy/remarkable-sidecar",
   },
   {
+    icon: "⏱️",
+    title: "crontop - btop-style live dashboard for your cron jobs",
+    href: "https://github.com/Fin-Murphy/crontop",
+  },
+  {
     icon: "🔁",
     title: "Protocol Tracker - Dog food for Reverb",
     href: "https://github.com/Fin-Murphy/Protocol-Tracker",

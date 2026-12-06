@@ -25,6 +25,7 @@
 - [Protocol Tracker](https://github.com/Fin-Murphy/Protocol-Tracker): native iOS app; production dog-fooding of Reverb
 - [Bug Zapper](https://github.com/Fin-Murphy/Bug-Zapper): browser extension for removing annoying page elements
 - [ScatterCLI](https://github.com/Fin-Murphy/ScatterCLI): shell interface integrating with Obsidian Kanban boards
+- [crontop](https://github.com/Fin-Murphy/crontop): btop-style live terminal dashboard for crontab jobs, with next-run countdowns, log tails, and failure detection (Python, curses, no dependencies)
 - [canvProj](https://github.com/Fin-Murphy/canvProj-main): pipeline turning Canvas assignments into Obsidian.md Kanban cards
 - [Portfolio site](https://github.com/Fin-Murphy/portfolio_website): this site — Next.js 16 + React 19 + Tailwind v4 with a custom animated ASCII wave-field background rendered from a pure sine-wave function
 - [Customite](https://github.com/Fin-Murphy/Customite-Theme): custom orange theme for Obsidian
